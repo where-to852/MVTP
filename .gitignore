@@ -1,0 +1,32 @@
+# Python and tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local models, datasets and generated outputs
+data/
+checkpoints/
+weights/
+outputs/
+results/
+eval/eval_logs/
+ablation_experiments/results/
+
+# Runtime files
+*.log
+*.jsonl
+*.zip
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.backup*
+*_backup.py
+*.bak
+liuhaotian/
+*_evaluation_results*.json
+*_predictions*.json

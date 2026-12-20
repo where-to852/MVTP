@@ -1,0 +1,16 @@
+name: mvtp
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch=2.0.1
+  - torchvision=0.15.2
+  - pytorch-cuda=11.7
+  - pip
+  - pip:
+      - transformers==4.31.0
+      - tokenizers==0.13.3
+      - sentencepiece==0.1.99
+      - accelerate==0.21.0

@@ -1,0 +1,23 @@
+{
+  "enabled": false,
+  "experiment_name": "baseline",
+  "description": "Baseline configuration with strategy overrides disabled",
+  "selection": {
+    "method": "original",
+    "params": {}
+  },
+  "clustering": {
+    "method": "original",
+    "params": {}
+  },
+  "similarity": {
+    "method": "original",
+    "params": {}
+  },
+  "threshold_multiplier": 1.0,
+  "max_compression_ratio": 1.0,
+  "padding_mask": {
+    "enabled": false,
+    "apply_in_similarity": false
+  }
+}

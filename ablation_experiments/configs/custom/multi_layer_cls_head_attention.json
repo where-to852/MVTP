@@ -1,0 +1,47 @@
+{
+  "enabled": true,
+  "experiment_name": "multi_layer_cls_head_attention",
+  "description": "MVTP configuration: multi-layer CLS saliency selection (layers 20-23) + head-level vision-text similarity (layers 0-3)",
+  "selection": {
+    "method": "multi_layer_cls",
+    "params": {
+      "layers": [
+        [
+          20,
+          23
+        ]
+      ],
+      "aggregation": "sum",
+      "k": 15,
+      "contamination": "auto",
+      "include_cls": false
+    }
+  },
+  "similarity": {
+    "method": "head_level_attention",
+    "params": {
+      "layers": [
+        [
+          0,
+          3
+        ]
+      ],
+      "heads": "all",
+      "head_aggregation": "sum",
+      "layer_aggregation": "sum",
+      "spatial_mode": true
+    }
+  },
+  "clustering": {
+    "method": "original",
+    "params": {
+      "cluster_size": 32
+    }
+  },
+  "threshold_multiplier": 1.0,
+  "max_compression_ratio": 0.105,
+  "padding_mask": {
+    "enabled": false,
+    "apply_in_similarity": false
+  }
+}
